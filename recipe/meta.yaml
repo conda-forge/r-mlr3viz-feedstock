@@ -1,4 +1,4 @@
-{% set version = "0.11.2" %}
+{% set version = "0.11.3" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/mlr3viz_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/mlr3viz/mlr3viz_{{ version }}.tar.gz
-  sha256: f5c55563082045c3911947211f477a25e473713661586012ad911876d175fdb1
+  sha256: 258c93fed07118ee2f7aadc95459eed60552ae9e889ea31b081c62c769dcfef6
 
 build:
   number: 0
