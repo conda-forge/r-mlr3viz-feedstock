@@ -3,7 +3,7 @@
 
 package:
   name: r-mlr3viz
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 258c93fed07118ee2f7aadc95459eed60552ae9e889ea31b081c62c769dcfef6
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
